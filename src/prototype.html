@@ -6828,9 +6828,9 @@ function countryName(n){ if(!n)return n; var c=RYSE_ISO2[n];
         if(S.n===0&&window.ryseHome){ window.ryseHome.sleep=Math.floor(m/60)+'h '+('0'+(m%60)).slice(-2)+'m'; try{ window.ryseRenderHome&&window.ryseRenderHome() }catch(_){} }
         try{ localStorage.setItem('ryse-last-profile',JSON.stringify(P)) }catch(_){}
         $('sl-done-t').textContent=rT('{d} saved',{d:durTxt(m)}); $('sl-done-p').textContent=rT('Saved for the night of {date}.',{date:dlong(d.bed)});
-        $('sh-sl').classList.add('done'); clearTimeout(doneT); doneT=setTimeout(function(){ if($('sh-sl').classList.contains('done')&&$('sh-sl').classList.contains('on')) closeSheet() },2500); return }
+        $('sh-sl').classList.add('done'); clearTimeout(doneT); doneT=setTimeout(function(){ if($('sh-sl').classList.contains('done')&&$('sh-sl').classList.contains('on')) closeSheet() },4000); return }
       if($('sh-sl').classList.contains('done')){ clearTimeout(doneT); closeSheet() } });
-    /* the confirmation goes away on its own after 2.5 s, on a tap, or with a swipe down */
+    /* the confirmation goes away on its own after 4 s, on a tap, or with a swipe down */
     var doneT=0, ty=null; $('sh-sl').addEventListener('touchstart',function(ev){ ty=ev.touches[0].clientY },{passive:true});
     $('sh-sl').addEventListener('touchend',function(ev){ if(ty!=null&&this.classList.contains('done')&&ev.changedTouches[0].clientY-ty>40){ clearTimeout(doneT); closeSheet() } ty=null },{passive:true});
   })();

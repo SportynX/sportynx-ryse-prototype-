@@ -29,7 +29,7 @@ img{max-width:100%}[hidden]{display:none!important}
   fit(); addEventListener('resize',fit); addEventListener('orientationchange',function(){ setTimeout(fit,250) }) })();
 /* Update gate (Ivan, 24 Oct): the version check starts at the very first byte, while the app downloads behind the loading screen.
    When the app is ready and a newer build is live, it reloads straight from the loading screen — the old first screen never shows. */
-(function(){ var B='1795896788'; window.__ryseB=B;
+(function(){ var B='1795897727'; window.__ryseB=B;
   var ver=window.fetch?fetch('version.json?u='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(v){return v&&v.b}).catch(function(){return null}):Promise.resolve(null);
   window.__ryseGate=function(cb){ var fired=false; function go(){ if(!fired){ fired=true; cb() } } setTimeout(go,1500);
     ver.then(function(nb){ if(fired) return; if(nb&&nb!==B){ var k='ryse-upd'; try{ if(sessionStorage.getItem(k)!==nb){ sessionStorage.setItem(k,nb); fired=true; location.replace(location.pathname+'?v='+nb); setTimeout(cb,20000); return } }catch(_){} } go() }) } })();
@@ -6866,9 +6866,9 @@ function countryName(n){ if(!n)return n; var c=RYSE_ISO2[n];
         if(S.n===0&&window.ryseHome){ window.ryseHome.sleep=Math.floor(m/60)+'h '+('0'+(m%60)).slice(-2)+'m'; try{ window.ryseRenderHome&&window.ryseRenderHome() }catch(_){} }
         try{ localStorage.setItem('ryse-last-profile',JSON.stringify(P)) }catch(_){}
         $('sl-done-t').textContent=rT('{d} saved',{d:durTxt(m)}); $('sl-done-p').textContent=rT('Saved for the night of {date}.',{date:dlong(d.bed)});
-        $('sh-sl').classList.add('done'); clearTimeout(doneT); doneT=setTimeout(function(){ if($('sh-sl').classList.contains('done')&&$('sh-sl').classList.contains('on')) closeSheet() },2500); return }
+        $('sh-sl').classList.add('done'); clearTimeout(doneT); doneT=setTimeout(function(){ if($('sh-sl').classList.contains('done')&&$('sh-sl').classList.contains('on')) closeSheet() },4000); return }
       if($('sh-sl').classList.contains('done')){ clearTimeout(doneT); closeSheet() } });
-    /* the confirmation goes away on its own after 2.5 s, on a tap, or with a swipe down */
+    /* the confirmation goes away on its own after 4 s, on a tap, or with a swipe down */
     var doneT=0, ty=null; $('sh-sl').addEventListener('touchstart',function(ev){ ty=ev.touches[0].clientY },{passive:true});
     $('sh-sl').addEventListener('touchend',function(ev){ if(ty!=null&&this.classList.contains('done')&&ev.changedTouches[0].clientY-ty>40){ clearTimeout(doneT); closeSheet() } ty=null },{passive:true});
   })();
@@ -8972,7 +8972,7 @@ var RYSE_MAP={"coarse":{"step":1.5,"lon0":-169,"lat1":84,"ids":["304","124","643
    downloaded in the background first; only when it is fully on the phone, nobody is touching the screen and the
    language screen is showing, the app switches to it (in about a second, under the loading cover). The screen is never
    left frozen on an old page while a download runs, which made Continue look dead. */
-(function(){var B='1795896788',busy=0,touch=0,CN='ryseon-app',BASE=new URL('./',location.href).href;
+(function(){var B='1795897727',busy=0,touch=0,CN='ryseon-app',BASE=new URL('./',location.href).href;
   addEventListener('pointerdown',function(){touch=Date.now()},true);addEventListener('touchstart',function(){touch=Date.now()},{capture:true,passive:true});
   try{ if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')) addEventListener('load',function(){ navigator.serviceWorker.register('sw.js').then(function(){ return navigator.serviceWorker.ready }).then(function(){ return cachedB() }).then(function(cb){ if(!cb) setTimeout(function(){ prefetch(B) },3000) }).catch(function(){}) }) }catch(_){}
   function safe(){ var L=document.getElementById('sLang'); return Date.now()-touch>4000&&L&&!L.classList.contains('is-hidden')&&!L.classList.contains('is-leaving')&&!window.__ryseQ&&!document.hidden }
