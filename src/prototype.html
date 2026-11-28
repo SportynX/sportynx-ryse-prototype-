@@ -2242,14 +2242,14 @@ html[data-theme=light][data-view=prof] .sx-edit input:not(.sheet:not(#sh-cal)):n
 .cal-acts small{display:block;margin-top:3px;font:500 12.5px/1.3 var(--font-body);color:rgba(200,207,221,.7)}
 .cal-acts .chev{margin-left:auto;width:14px;height:14px;color:rgba(200,207,221,.5)}
 .cal-acts p{margin:0;padding:14px 16px;font:500 13.5px/1.4 var(--font-body);color:rgba(200,207,221,.8)}
-.cal-sch{margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08);padding-bottom:8px}
+.cal-sch{margin-top:30px;padding-top:24px;border-top:1px solid rgba(255,255,255,.08);padding-bottom:8px}
 .sx-h{display:flex;justify-content:space-between;align-items:center;gap:10px;font:600 10.5px/1 var(--font-body);letter-spacing:.2em;text-transform:uppercase;color:rgba(200,207,221,.82)}
 .sx-h b{font-weight:600;color:#8FB0FF;white-space:nowrap}
-.sx-dr{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px}
+.sx-dr{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:10px 0 10px}
 .sx-dr h4{margin:0;font:700 17px/1.15 var(--font-display);text-transform:uppercase;color:#F5F7FB}
 .sx-dr button{flex:none;height:30px;padding:0 11px;border-radius:15px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.05);color:#F5F7FB;font:600 12px/1 var(--font-body);cursor:pointer}
 .sx{list-style:none;margin:8px 0 0;padding:0}
-.sx li{display:grid;grid-template-columns:50px 3px minmax(0,1fr) auto;gap:0 12px;align-items:center;padding:12px 0;border-top:1px solid rgba(255,255,255,.07)}
+.sx li{display:grid;grid-template-columns:50px 3px minmax(0,1fr) auto;gap:0 14px;align-items:center;padding:18px 0;border-top:1px solid rgba(255,255,255,.07)}
 .sx li:first-child{border-top:0}
 .sx .t{font:600 15px/1 var(--font-display);color:#F5F7FB;font-variant-numeric:tabular-nums}
 .sx .bar{align-self:stretch;border-radius:2px;background:rgba(255,255,255,.16)}
@@ -2259,18 +2259,19 @@ html[data-theme=light][data-view=prof] .sx-edit input:not(.sheet:not(#sh-cal)):n
 .sx .k{flex:none;height:18px;padding:0 6px;border-radius:5px;font:700 9px/18px var(--font-body);letter-spacing:.1em;text-transform:uppercase;background:rgba(255,255,255,.08);color:rgba(220,226,238,.85)}
 .sx .k.tr{background:rgba(47,107,255,.2);color:#8FB0FF}.sx .k.mt{background:#2F6BFF;color:#fff}.sx .k.ph{background:rgba(224,165,74,.16);color:#E0B270}.sx .k.md{background:rgba(226,90,90,.15);color:#E98A8A}
 .sx b{font:600 15px/1.2 var(--font-body);color:#F5F7FB;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.sx small{display:block;margin-top:5px;font:500 12.5px/1.25 var(--font-body);color:rgba(200,207,221,.7);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sx small{display:block;margin-top:7px;font:500 12.5px/1.25 var(--font-body);color:rgba(200,207,221,.7);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sx .s{font:500 12px/1 var(--font-body);color:rgba(200,207,221,.6);text-align:right;white-space:nowrap}
-.sx .s em{display:block;margin-top:5px;font-style:normal;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(143,176,255,.75)}
+.sx .s em{display:block;margin-top:7px;font-style:normal;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:rgba(143,176,255,.75)}
 .sx li.me .s em{color:rgba(220,226,238,.6)}
 .sx li.done .t,.sx li.done b{color:rgba(245,247,251,.55)}
 .sx li[data-mx-day]{cursor:pointer}
 .cal-sch .empty{margin:16px 0 0;font:500 14px/1.45 var(--font-body);color:rgba(200,207,221,.75)}
 /* sheet almost to the top, slimmer white button, legend in one row (Ivan, 28 Nov) */
 .sheet.cal,.sheet.cal.full{height:calc(100% - env(safe-area-inset-top,0px) - 8px)!important;max-height:none!important}
-#sh-cal .cal-add{height:44px;min-height:44px;border-radius:22px;font-size:15px;gap:8px}
+#sh-cal .cal-add{height:48px;min-height:48px;border-radius:24px;font-size:15px;gap:8px}
 #sh-cal .cal-add svg{width:17px;height:17px}
-#sh-cal .cal-legend{flex-wrap:nowrap;justify-content:space-between;gap:0 10px;margin:12px 2px 14px;font-size:11.5px;white-space:nowrap}
+#sh-cal .cal-legend{flex-wrap:nowrap;justify-content:space-between;gap:0 10px;margin:2px 0 30px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.06);font-size:11.5px;white-space:nowrap}
+html[data-theme=light][data-view=prof] #sh-cal .cal-legend{background:#fff;border-color:rgba(14,21,36,.08)}
 html[data-theme=light][data-view=prof] .sx-dr h4,html[data-theme=light][data-view=prof] .sx .t,html[data-theme=light][data-view=prof] .sx b{color:#0E1524}
 html[data-theme=light][data-view=prof] .sx-h,html[data-theme=light][data-view=prof] .sx small,html[data-theme=light][data-view=prof] .sx .s{color:#5A6375}
 html[data-theme=light][data-view=prof] .sx li{border-color:rgba(14,21,36,.08)}
@@ -5715,7 +5716,7 @@ function countryName(n){ if(!n)return n; var c=RYSE_ISO2[n];
     var pr=CAL.sel.split('-'), d=new Date(+pr[0],+pr[1]-1,+pr[2]), diff=Math.round((dayKey(d)-dayKey(t))/864e5), df;
     try{ df=new Intl.DateTimeFormat(loc,{weekday:'long',day:'numeric',month:'long'}) }catch(_){ df=new Intl.DateTimeFormat('en',{weekday:'long',day:'numeric',month:'long'}) }
     var L=daySchedule(d), nowM=t.getHours()*60+t.getMinutes(), when=diff===0?rT('Today'):(diff===1?rT('Tomorrow'):(diff===-1?rT('Yesterday'):''));
-    var hd='<div class="sx-h"><span>'+e((when?when+' · ':'')+rT('Schedule'))+'</span><b>'+e(rTp('{n} events',L.length))+'</b></div><div class="sx-dr"><h4>'+e(df.format(d))+'</h4><button type="button" data-sch-day>'+e(rT('Day report'))+' ›</button></div>';
+    var hd='<div class="sx-h"><span>'+e((when?when+' · ':'')+rT('Schedule'))+'</span><b>'+e(rTp('{n} events',L.length))+'</b></div><div class="sx-dr"><h4>'+e(df.format(d))+'</h4></div>';
     var body=L.length?'<ol class="sx">'+L.map(function(x){ var done=diff<0||(diff===0&&x.t+x.dur<=nowM), K=KB[x.kind]||['',''], stats=x.cls==='mt'&&diff<0;
       var sub=[x.place?rT(x.place):'',rT('{n} min',{n:x.dur}),stats?rT('Full stats')+' ›':''].filter(Boolean).join(' · ');
       return '<li class="'+K[1]+(x.who==='me'?' me':'')+(done?' done':'')+'"'+(stats?' data-mx-day="'+CAL.sel+'" role="button"':'')+'><span class="t">'+hhmm(x.t)+'</span><i class="bar"></i><div class="m"><div class="l"><span class="k '+K[1]+'">'+e(rT(K[0]))+'</span><b>'+e(rT(x.title))+'</b></div><small>'+e(sub)+'</small></div><span class="s">'+e(rT(done?'Done':'Upcoming'))+'<em>'+e(rT(x.who==='me'?'Personal':'Club'))+'</em></span></li>' }).join('')+'</ol>'
